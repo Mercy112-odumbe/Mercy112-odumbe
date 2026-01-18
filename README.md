@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+
+I'm a computer science enthsiast focusing on web applications.
+
 <!--
 **Mercy112-odumbe/Mercy112-odumbe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
